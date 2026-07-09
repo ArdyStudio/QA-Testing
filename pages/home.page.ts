@@ -9,7 +9,6 @@ export class HomePage {
   constructor(page: Page) {
     this.page = page;
     this.logo = page.locator('header img').first();
-    // Locator spesifik berdasarkan aria-label
     this.navMenu = page.getByLabel('Menu'); 
     this.footer = page.locator('footer');
   }
@@ -18,7 +17,6 @@ export class HomePage {
     await this.page.goto('/');
   }
 
-  // Method ini akan mencoba klik hanya jika elemen terlihat
   async clickNavMenu() {
     if (await this.navMenu.isVisible()) {
       await this.navMenu.click();
