@@ -1,0 +1,44 @@
+<testsuites id="" name="" tests="12" failures="0" skipped="1" errors="0" time="15.117591999999998">
+<testsuite name="example.spec.ts" timestamp="2026-07-09T06:53:46.612Z" hostname="chromium" tests="2" failures="0" skipped="0" time="2.587" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="1.12">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="1.467">
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2026-07-09T06:53:46.612Z" hostname="chromium" tests="4" failures="0" skipped="1" time="9.369" errors="0">
+<testcase name="Homepage Validation Suite › Scenario 1: Page Loads Successfully" classname="homepage.spec.ts" time="3.757">
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 2: Validasi Elemen UI Utama" classname="homepage.spec.ts" time="2.031">
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 3: Navigation Link Berfungsi" classname="homepage.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 4: Responsive Check" classname="homepage.spec.ts" time="1.678">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.ts" timestamp="2026-07-09T06:53:46.612Z" hostname="mobile" tests="2" failures="0" skipped="0" time="2.673" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="1.289">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="1.384">
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2026-07-09T06:53:46.612Z" hostname="mobile" tests="4" failures="0" skipped="0" time="8.914" errors="0">
+<testcase name="Homepage Validation Suite › Scenario 1: Page Loads Successfully" classname="homepage.spec.ts" time="2.576">
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 2: Validasi Elemen UI Utama" classname="homepage.spec.ts" time="2.099">
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 3: Navigation Link Berfungsi" classname="homepage.spec.ts" time="2.167">
+<system-out>
+<![CDATA[Menu disembunyikan (Desktop view), tidak perlu klik.
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Validation Suite › Scenario 4: Responsive Check" classname="homepage.spec.ts" time="2.072">
+</testcase>
+</testsuite>
+</testsuites>
