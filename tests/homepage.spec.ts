@@ -18,18 +18,14 @@ test.describe('Homepage Validation Suite', () => {
   test('Scenario 2: Validasi Elemen UI Utama', async ({ isMobile }) => {
     await expect(homePage.logo).toBeVisible();
     await expect(homePage.footer).toBeVisible();
-    
-    // Hanya validasi menu di mobile, karena di desktop button-nya hidden
     if (isMobile) {
       await expect(homePage.navMenu).toBeVisible();
     }
   });
 
   test('Scenario 3: Navigation Link Berfungsi', async ({ isMobile }) => {
-    // Kita hanya menjalankan aksi klik jika di mobile
     if (isMobile) {
       await homePage.clickNavMenu();
-      // Tambahkan assertion di sini jika ada menu yang terbuka
     } else {
       test.skip(); // Melewati test di desktop karena menu tidak bisa diklik
     }
